@@ -10,7 +10,7 @@ AI based news checker
 [![Accuracy](https://img.shields.io/badge/Accuracy-95%25-brightgreen)]()
 
 
-| Gaurav Maurya 
+| Harshvardhan Vaishnav, Gaurav Maurya 
 
 
 
