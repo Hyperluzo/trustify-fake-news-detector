@@ -2,7 +2,6 @@
 =============================================================
   Trustify v2.0 — FastAPI Backend
   Authors: Chandan Upadhyay | Gaurav Maurya | Harshvardhan Vaishnav
-  JECRC University, Jaipur | 2025-26
 
   Endpoints:
     GET  /                  → Frontend HTML
@@ -265,7 +264,6 @@ async def startup_event():
     print("\n" + "="*60)
     print("  🛡️  Trustify v2.0 — AI Fake News Detection System")
     print("  Chandan Upadhyay | Gaurav Maurya | Harshvardhan Vaishnav")
-    print("  JECRC University, Jaipur | 2025-26")
     print("="*60)
     print(f"  🌐 Frontend:  http://localhost:{config.PORT}")
     print(f"  📚 API Docs:  http://localhost:{config.PORT}/docs")
