@@ -1,6 +1,6 @@
 """
 =============================================================
-  Trustify v2.0 — FastAPI Backend
+  Trustify v3.0 — FastAPI Backend
   Authors: Chandan Upadhyay | Gaurav Maurya | Harshvardhan Vaishnav
 
   Endpoints:
