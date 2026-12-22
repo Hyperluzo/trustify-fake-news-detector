@@ -29,7 +29,6 @@ def banner():
     print("\n" + "═"*60)
     print("  🛡️  Trustify v2.0 — AI Fake News Detection System")
     print("  Chandan Upadhyay | Gaurav Maurya | Harshvardhan Vaishnav")
-    print("  JECRC University, Jaipur | 2025-26")
     print("═"*60)
 
 def check_model():
