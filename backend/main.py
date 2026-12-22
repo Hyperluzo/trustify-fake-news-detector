@@ -262,7 +262,7 @@ def _save_history(result: dict, text: str):
 @app.on_event("startup")
 async def startup_event():
     print("\n" + "="*60)
-    print("  🛡️  Trustify v2.0 — AI Fake News Detection System")
+    print("  🛡️  Trustify v3.0 — AI Fake News Detection System")
     print("  Chandan Upadhyay | Gaurav Maurya | Harshvardhan Vaishnav")
     print("="*60)
     print(f"  🌐 Frontend:  http://localhost:{config.PORT}")
