@@ -1,7 +1,7 @@
 """
 =============================================================
   Trustify v3.0 — Central Configuration
-  Authors: Gaurav Maurya
+  Authors: Harshvardhan Vaishnav, Gaurav Maurya
 =============================================================
   Set your API keys here OR as environment variables.
   Keys marked OPTIONAL work without configuration.
@@ -14,7 +14,7 @@ class Config:
     # ── Project Info ───────────────────────────────────────────
     PROJECT_NAME    = "Trustify"
     VERSION         = "3.0.0"
-    AUTHORS         = ["Gaurav Maurya"]
+    AUTHORS         = ["Harshvardhan Vaishnav","Gaurav Maurya"]
 
     # ── Server ─────────────────────────────────────────────────
     HOST            = "0.0.0.0"
